@@ -1,0 +1,65 @@
+:root {
+  /* Color tokens — a "ledger / registry" identity, not the generic cream+terracotta look */
+  --ink: #16261f;
+  --ink-soft: #3b4a42;
+  --paper: #eef0ec;
+  --paper-raised: #ffffff;
+  --line: #d7dcd4;
+  --pine: #2f6f4e;
+  --pine-dark: #234f39;
+  --amber: #c1440e;
+  --amber-soft: #f3e2d8;
+  --slate: #5b6b63;
+  --danger: #b3261e;
+  --shadow: 0 1px 2px rgba(22, 38, 31, 0.06), 0 4px 12px rgba(22, 38, 31, 0.05);
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--pine);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
